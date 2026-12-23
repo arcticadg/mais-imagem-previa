@@ -12,7 +12,7 @@
     <meta property="og:title" content="Mais Imagem – Clínica de Diagnóstico por Imagem">
     <meta property="og:description" content="Ressonância magnética em Timóteo, MG. Conheça a Mais Imagem e veja como chegar à clínica no bairro Funcionários.">
     <link rel="icon" href="./brand/mais-imagem-simbolo.svg" type="image/svg+xml">
-    <link rel="preload" as="style" href="./build/assets/app-qrKqbl54.css" /><link rel="modulepreload" as="script" href="./build/assets/app-DB9H0i7a.js" /><link rel="stylesheet" href="./build/assets/app-qrKqbl54.css" /><script type="module" src="./build/assets/app-DB9H0i7a.js"></script></head>
+    <link rel="preload" as="style" href="./build/assets/app-1T_GyreF.css" /><link rel="modulepreload" as="script" href="./build/assets/app-DB9H0i7a.js" /><link rel="stylesheet" href="./build/assets/app-1T_GyreF.css" /><script type="module" src="./build/assets/app-DB9H0i7a.js"></script></head>
 <body id="inicio">
     <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
     <header class="site-header">
@@ -24,11 +24,12 @@
         <a class="mi-btn mi-btn--accent nav-booking" href="https://wa.me/5531997724222?text=Ol%C3%A1%2C%20Mais%20Imagem%21%20Gostaria%20de%20agendar%20um%20exame.%20Quais%20hor%C3%A1rios%20est%C3%A3o%20dispon%C3%ADveis%3F">Agendar exame</a>
         <button class="mi-btn mi-btn--outline menu-toggle" type="button" hidden x-init="$el.hidden = false"
             x-ref="toggle" @click="open = !open" :aria-expanded="open" aria-expanded="false" aria-controls="site-nav">Menu</button>
-        <ul class="mi-nav__links" id="site-nav" :data-collapsed="!open" @click="if ($event.target.closest('a')) open = false">
+        <ul class="mi-nav__links" id="site-nav" x-cloak :data-collapsed="!open" @click="if ($event.target.closest('a')) open = false">
                             <li><a class="mi-nav__link" href="#exames">Exames</a></li>
                             <li><a class="mi-nav__link" href="#preparo-de-exames">Preparo</a></li>
                             <li><a class="mi-nav__link" href="#convenios">Convênios</a></li>
                             <li><a class="mi-nav__link" href="#resultados">Resultados</a></li>
+                            <li><a class="mi-nav__link" href="#sobre-nos">Sobre nós</a></li>
                             <li><a class="mi-nav__link" href="#contato">Contato</a></li>
                     </ul>
     </nav>
@@ -38,20 +39,20 @@
     <section class="hero" aria-labelledby="hero-title">
         <div class="container hero__grid">
             <div class="hero__text">
-                <p class="eyebrow t-eyebrow">Diagnóstico por imagem em Timóteo</p>
-                <h1 class="hero__title t-display" id="hero-title">Precisão no diagnóstico. <em>Cuidado em cada detalhe.</em></h1>
-                <p class="hero__lead t-lead">Faça sua ressonância magnética na Mais Imagem. Fale com a equipe para agendar e tirar suas dúvidas antes do exame.</p>
+                <p class="eyebrow t-eyebrow">Ressonância magnética em Timóteo</p>
+                <h1 class="hero__title t-display" id="hero-title">Precisão para o diagnóstico. Presença para cuidar.</h1>
+                <p class="hero__lead t-lead">Na Mais Imagem, você encontra uma estrutura dedicada à ressonância magnética e uma equipe próxima para orientar cada etapa do seu exame.</p>
                 <div class="hero__actions">
                     <a class="mi-btn mi-btn--accent mi-btn--lg" href="https://wa.me/5531997724222?text=Ol%C3%A1%2C%20Mais%20Imagem%21%20Gostaria%20de%20agendar%20um%20exame.%20Quais%20hor%C3%A1rios%20est%C3%A3o%20dispon%C3%ADveis%3F">Agendar pelo WhatsApp</a>
                     <a class="mi-btn mi-btn--outline mi-btn--lg" href="#exames">Conhecer o exame</a>
                 </div>
             </div>
             <figure class="hero__media editorial-photo">
-                <img class="hero__photo" src="./images/ressonancia-ilustrativa.webp"
-                    srcset="./images/ressonancia-ilustrativa-720.webp 720w, ./images/ressonancia-ilustrativa.webp 1440w"
+                <img class="hero__photo" src="./images/equipamento-ressonancia-mais-imagem.webp"
+                    srcset="./images/equipamento-ressonancia-mais-imagem-720.webp 720w, ./images/equipamento-ressonancia-mais-imagem.webp 960w"
                     sizes="(min-width: 1248px) 592px, (min-width: 940px) 48vw, (min-width: 760px) calc((100vw - 80px) / 2), (min-width: 624px) 576px, calc(100vw - 32px)"
-                    width="1440" height="960" fetchpriority="high" alt="Aparelho de ressonância magnética com mesa de exame">
-                <figcaption>Imagem ilustrativa</figcaption>
+                    width="960" height="1280" fetchpriority="high" alt="Equipamento de ressonância magnética da Mais Imagem">
+                <figcaption>Equipamento de ressonância magnética da Mais Imagem</figcaption>
             </figure>
         </div>
     </section>
@@ -157,23 +158,43 @@
         </div>
     </section>
 
-    <section id="sobre-nos" class="section" aria-labelledby="sobre-title">
-        <div class="container story">
-            <figure class="editorial-photo">
-                <img src="./images/acolhimento-ilustrativo.webp" width="1000" height="666"
-                    loading="lazy" decoding="async" alt="Profissional de saúde conversa com uma paciente">
-                <figcaption>Imagem ilustrativa</figcaption>
-            </figure>
-            <div class="story__copy">
-                <header class="mi-sh">
-                    <p class="mi-sh__eyebrow">Sobre nós</p>
-                    <h2 class="mi-sh__title" id="sobre-title">Mais do que imagens, cuidado com pessoas.</h2>
-                    <p class="mi-sh__lead">Cada exame faz parte de uma jornada de saúde. Na Mais Imagem, nosso compromisso é orientar você e respeitar suas necessidades em cada etapa do atendimento.</p>
-                </header>
-                <div id="nossa-equipe">
-                    <h3 class="t-h4">Nossa equipe</h3>
-                    <p class="muted">Conte com a equipe para tirar dúvidas sobre o agendamento e o preparo do seu exame.</p>
+    <section id="sobre-nos" class="section story-section" aria-labelledby="sobre-title">
+        <div class="container">
+            <header class="mi-sh story-heading">
+                <p class="mi-sh__eyebrow">Sobre nós</p>
+                <h2 class="mi-sh__title" id="sobre-title">Uma clínica que nasceu de uma parceria</h2>
+                <p class="mi-sh__lead">A Mais Imagem começou com uma conversa entre profissionais que queriam ampliar o acesso à ressonância magnética em Timóteo.</p>
+            </header>
+
+            <div class="story">
+                <figure class="editorial-photo story__portrait">
+                    <img src="./images/socios-mais-imagem.webp" width="960" height="1280"
+                        loading="lazy" decoding="async" alt="Os quatro sócios fundadores da Mais Imagem reunidos na clínica">
+                    <figcaption>Os quatro sócios fundadores da Mais Imagem</figcaption>
+                </figure>
+                <div class="story__copy">
+                    <p>Em 2025, Bruno Viana, proprietário da Clínica Especialle, decidiu dar um novo passo: trazer um serviço de ressonância magnética para a cidade. O primeiro convite foi feito ao médico radiologista Fábio Pessoa.</p>
+                    <p>Como colocar um serviço desse porte em funcionamento exige experiência, planejamento e confiança, Rômulo Avancini e José Geraldo também se juntaram ao projeto. Cada um trouxe sua vivência para transformar a ideia em uma clínica construída a várias mãos.</p>
+                    <p>Depois de meses de reuniões, escolhas e trabalho, a Mais Imagem foi inaugurada em 9 de dezembro de 2026, ao lado da Clínica Especialle. O equipamento ganhou uma casa; a parceria ganhou um propósito comum: cuidar das pessoas de Timóteo e região com responsabilidade e proximidade.</p>
+                    <div class="story__founders" id="nossa-equipe">
+                        <h3 class="t-h4">Quem começou essa história</h3>
+                        <p>Da esquerda para a direita na foto: Rômulo Avancini, Bruno Viana, Fábio Pessoa e José Geraldo.</p>
+                    </div>
                 </div>
+            </div>
+
+            <div class="structure">
+                <div class="structure__copy">
+                    <h3 class="t-h3">Um ambiente feito para receber bem</h3>
+                    <p>A sala abriga o equipamento de ressonância magnética em um espaço claro e acolhedor. A iluminação e a paisagem nas paredes ajudam a deixar o momento do exame menos impessoal.</p>
+                </div>
+                <figure class="editorial-photo structure__photo">
+                    <img src="./images/ambiente-ressonancia-mais-imagem.webp"
+                        srcset="./images/ambiente-ressonancia-mais-imagem-720.webp 720w, ./images/ambiente-ressonancia-mais-imagem.webp 960w"
+                        sizes="(min-width: 760px) 62vw, calc(100vw - 32px)" width="960" height="1280"
+                        loading="lazy" decoding="async" alt="Sala e equipamento de ressonância magnética da Mais Imagem">
+                    <figcaption>Ambiente real da Mais Imagem</figcaption>
+                </figure>
             </div>
         </div>
     </section>
